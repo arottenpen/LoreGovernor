@@ -107,6 +107,31 @@
     flex: 0 0 150px;
 }
 
+/* Give entry names the full row on narrow screens instead of truncating them. */
+@media (max-width: 600px) {
+    .lore-governor-entry-assign-row {
+        align-items: stretch;
+        flex-direction: column;
+        gap: 0.35em;
+        padding: 0.45em 0;
+    }
+
+    .lore-governor-entry-assign-row span {
+        flex: none;
+        min-width: 0;
+        overflow: visible;
+        text-overflow: clip;
+        white-space: normal;
+        overflow-wrap: anywhere;
+    }
+
+    .lore-governor-entry-assign-row select {
+        flex: 0 0 auto;
+        width: 100%;
+        min-width: 0;
+    }
+}
+
 .lore-governor-add-group-row {
     margin-top: 0.5em;
 }
